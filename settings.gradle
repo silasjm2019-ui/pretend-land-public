@@ -1,0 +1,2 @@
+rootProject.name = "PretendLand"
+include ":app"
